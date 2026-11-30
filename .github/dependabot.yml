@@ -16,6 +16,11 @@ updates:
       - "dependencies"
       - "automerge"
 
+    # Keep the release toolchain compatible with Yarn Classic.
+    ignore:
+      - dependency-name: "changesets/action"
+        versions: [">= 2.0.0"]
+
   - package-ecosystem: "npm"
     directory: "/"
     commit-message:
@@ -52,6 +57,13 @@ updates:
         update-types:
         - "minor"
         - "patch"
+    # Keep the release toolchain compatible with Yarn Classic.
+    ignore:
+      - dependency-name: "@changesets/cli"
+        versions: [">= 3.0.0"]
+      - dependency-name: "@changesets/changelog-github"
+        versions: [">= 1.0.0"]
+
     # example for ignoring dependencies:
     # ignore:
     #   - dependency-name: tap
