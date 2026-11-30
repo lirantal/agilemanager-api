@@ -85,3 +85,10 @@ The Yarn setup writes its bin directory to `GITHUB_PATH` in CI; locally add
 Upgrade the pins in a maintenance PR, choose releases at least 30 days old,
 and run the project checks. The bootstrap keeps `.npmrc` policies enabled.
 Periodic upgrade automation is not configured.
+
+## Changesets compatibility
+
+While this repository uses Yarn Classic, keep Changesets CLI on v2,
+`@changesets/changelog-github` below v1, and `changesets/action` on v1.
+CLI v3 does not support Yarn Classic. Dependabot excludes these incompatible
+versions until a package-manager migration is completed.
